@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>معرض Jewel 💎</title>
+  <style>
+    body {
+      background-color: #ffc0cb; /* وردي فاتح */
+      text-align: center;
+      font-family: "Cairo", sans-serif;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: white;
+      background-color: #ff66b2;
+      padding: 20px 40px;
+      border-radius: 30px;
+      display: inline-block;
+      font-size: 32px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 40px;
+    }
+    img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>معرض أعمالي 🎨</h1>
+  <div class="gallery">
+    <img src="image1.jpg" alt="صورة 1">
+    <img src="image2.jpg" alt="صورة 2">
+    <img src="image3.jpg" alt="صورة 3">
+  </div>
+</body>
+</html>
